@@ -31,6 +31,7 @@
       <li><strong>באילו ימים נפתחה האפליקציה:</strong> אנחנו שומרים באילו ימים נפתחה האפליקציה (רק התאריך), כדי להבין אם Tommy עוזר לאנשים לחזור אליו. זה לא כולל שום פרט על האנשים שבמגדלור שלך.</li>
       <li><strong>לחיצות על התראות:</strong> כשלוחצים על התראה של Tommy, נשמר איזה סוג התראה זה היה ועל מה לחצת (למשל וואטסאפ), כדי להבין אם ההתראות עוזרות. לא נשמר על מי ההתראה.</li>
       <li><strong>צעדים באפליקציה:</strong> אילו מסכים נפתחו ואילו צעדים נעשו, למשל כניסה, אישור הרשאה, הוספת אדם או סימון "דיברנו". נשמרים רק סוג הצעד, מספרים ומזהה אקראי של הטלפון, בלי שמות, מספרי טלפון או טקסט. כך אנחנו מבינים איפה קשה לאנשים ומשפרים את Tommy.</li>
+      <li><strong>הקלטת מסך לתיקון תקלות:</strong> במקרים מסוימים, בעיקר כשמשהו משתבש, נשמרת הקלטה של המסך באיכות נמוכה, כדי לראות איפה נתקעים. כל הטקסטים, התמונות והציורים מוסתרים בהקלטה, כך שלא רואים שמות, מספרי טלפון או אנשי קשר. ההקלטות נשמרות אצל Sentry.</li>
       <li><strong>דיווחי שגיאות:</strong> כשמשהו משתבש באפליקציה, נשלחים פרטים טכניים על השגיאה: סוג הטלפון, גרסת האפליקציה, מזהה אקראי של ההתקנה ומה קרה בקוד. לא נשלחים שם, מייל, טלפון או אנשי קשר.</li>
       <li><strong>המפגשים שלי:</strong> לחבורה שפתחת נשמרים השם שנתת לה, כל כמה זמן נפגשים וכמה אתם בחבורה. מי שמסמן ימים בעמוד הסקר נכנס עם Google או Apple, ונשמרים השם שלו והימים שסימן. מנהל המפגש רואה את השמות והימים של מי שסימן, כדי למצוא יום שמתאים לכולם.</li>
       <li><strong>המנוי:</strong> אם יש לך מנוי, נשמר המצב שלו (בתקופת ניסיון, פעיל או הסתיים) ועד מתי. התשלום עצמו נעשה אצל Apple או Google, ופרטי האשראי שלך לא מגיעים אלינו.</li>
@@ -50,7 +51,7 @@
     <ul>
       <li><strong>Supabase:</strong> אחסון המידע והכניסה לחשבון.</li>
       <li><strong>Google ו-Apple:</strong> הכניסה לחשבון, לפי בחירתך.</li>
-      <li><strong>Sentry:</strong> קבלת דיווחי שגיאות, בשרתים באיחוד האירופי.</li>
+      <li><strong>Sentry:</strong> קבלת דיווחי שגיאות והקלטות מסך מוסתרות, בשרתים באיחוד האירופי.</li>
       <li><strong>Expo, Apple ו-Google (Firebase):</strong> העברת ההתראות שהשרת שולח לטלפון שלך.</li>
       <li><strong>RevenueCat:</strong> בדיקת המנוי מול Apple ו-Google. מקבלים מזהה משתמש ומצב המנוי בלבד.</li>
     </ul>
@@ -92,6 +93,7 @@
         <li><strong>The days you opened the app:</strong> we keep which days the app was opened (the date only), to understand whether Tommy helps people come back to it. This includes nothing about the people in your lighthouse.</li>
         <li><strong>Taps on notifications:</strong> when you tap a Tommy notification, we keep which kind of notification it was and what you tapped (for example WhatsApp), to understand whether notifications help. We do not keep who the notification was about.</li>
         <li><strong>Steps in the app:</strong> which screens were opened and which steps were taken, for example signing in, allowing a permission, adding a person or marking "we talked". Only the kind of step, numbers and a random phone ID are kept, never names, phone numbers or text. This shows us where people get stuck, so we can improve Tommy.</li>
+        <li><strong>Screen recordings to fix problems:</strong> in some cases, mostly when something goes wrong, a low-quality recording of the screen is kept, to see where people get stuck. All text, images and drawings are masked in it, so no names, phone numbers or contacts can be seen. Recordings are kept at Sentry.</li>
         <li><strong>Error reports:</strong> when something goes wrong in the app, technical details about the error are sent: the phone model, the app version, a random install ID and what happened in the code. No name, email, phone number or contacts are sent.</li>
         <li><strong>My meetups:</strong> for a group you open, the name you gave it, how often you meet and how many you are. Whoever marks days on the poll page signs in with Google or Apple, and their name and the days they marked are kept. The organizer sees the names and days of those who marked, to find a day that suits everyone.</li>
         <li><strong>Subscription:</strong> if you subscribe, its state (trial, active or ended) and until when. Payment itself happens at Apple or Google, and your card details never reach us.</li>
@@ -111,7 +113,7 @@
       <ul>
         <li><strong>Supabase:</strong> data storage and sign-in.</li>
         <li><strong>Google and Apple:</strong> sign-in, as you choose.</li>
-        <li><strong>Sentry:</strong> error reports, on servers in the European Union.</li>
+        <li><strong>Sentry:</strong> error reports and masked screen recordings, on servers in the European Union.</li>
         <li><strong>Expo, Apple and Google (Firebase):</strong> delivering the notifications our server sends to your phone.</li>
         <li><strong>RevenueCat:</strong> checking the subscription with Apple and Google. They receive a user ID and the subscription state only.</li>
       </ul>
